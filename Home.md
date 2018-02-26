@@ -16,7 +16,7 @@ The app is a world map in which each country’s size is distorted based on its 
 
 ## Calendar
 
-[The calendar for the project is here.](https://calendar.google.com/calendar/r?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+[The calendar for the project is here.](https://calendar.google.com/calendar/r?cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ## Product Backlog
 *	Link to the Product Backlog
