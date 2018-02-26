@@ -6,52 +6,52 @@ The People Map
 
 Matthew Sokolovsky ms98862n@pace.edu
 
-Short description of the app
+## Short description of the app
 
 The app is a world map in which each country’s size is distorted based on its percentage of the world’s population.
 
-Idea Proposal
+## Idea Proposal
 
 [The proposal is here.](https://docs.google.com/document/d/1Fo2G6dkp2nxN-gCN9mskJZQ_3wPKAMsiHDTvcM7T37A/edit)
 
-Calendar
+## Calendar
 
 [The calendar for the project is here.](https://calendar.google.com/calendar/r?cid=OXUwZHJsYXZnYTloY2RiaTkxcTNvcG81OWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
-Product Backlog
-•	Link to the‘Product Backlog’
-Architecture &Design
-•	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
-Content
-•	Link to the content (questionnaire, pictures, links etc…)
-•	This may be in GitHub issues and labelled as Content
-•	We need to have access to all the content in one click!
-Sprint 1 / 2 / 3
-•	Sprint Planning / Goal
-•	Scrums
-o	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
-•	Demo & Retrospectives (the demo has a video)
-•	Code
-o	Link to the code. Be sure that all team members contribute to the code.
-•	Testing
-o	Link to bug reports organized by sprint
-o	Testing report
-•	[Auditing
-o	Red/orange/green status
-o	Auditing report]
-Process description
-•	Reflection on the process used during the project (to be done at the end of the semester)
-Communications
-•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-Tools
-•	List of tools for the project organized by Project Management, Technical and Communications tools
-•	List all the tools
+## Product Backlog
+*	Link to the Product Backlog
+## Architecture & Design
+*	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+## Content
+*	Link to the content (questionnaire, pictures, links etc…)
+*	This may be in GitHub issues and labelled as Content
+*	We need to have access to all the content in one click!
+## Sprint 1 / 2 / 3
+*	Sprint Planning / Goal
+*	Scrums
+1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
+*	Demo & Retrospectives (the demo has a video)
+*	Code
+1. Link to the code. Be sure that all team members contribute to the code.
+*	Testing
+1. 	Link to bug reports organized by sprint
+2. 	Testing report
+*	Auditing
+1.	Red/orange/green status
+2.	Auditing report
+## Process description
+*	Reflection on the process used during the project (to be done at the end of the semester)
+## Communications
+*	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+## Tools
+*	List of tools for the project organized by Project Management, Technical and Communications tools
+*	List all the tools
 
 NB: 
-•	The organization of the wiki is important
-•	The English is important
-•	The form is important. It must be easy for the reader to go through all the material
-•	Create pages if necessary to make the documentation easier to read
-•	Please do not use long urls. Use short urls
-•	The organization of the wiki can be changed but all the components must be available
-•	The size of the images on the wiki must be adapted
+*	The organization of the wiki is important
+*	The English is important
+*	The form is important. It must be easy for the reader to go through all the material
+*	Create pages if necessary to make the documentation easier to read
+*	Please do not use long urls. Use short urls
+*	The organization of the wiki can be changed but all the components must be available
+*	The size of the images on the wiki must be adapted
