@@ -18,6 +18,8 @@ The app is a world map where countries are bigger depending on how many people t
 
 [The calendar for the project is here.](https://calendar.google.com/calendar/r?cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
+(To be completed)
+
 ## Product Backlog
 *	Link to the Product Backlog
 ## Architecture & Design
