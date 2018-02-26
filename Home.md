@@ -8,7 +8,7 @@ Matthew Sokolovsky ms98862n@pace.edu
 
 ## Short description of the app
 
-The app is a world map in which each country’s size is distorted based on its percentage of the world’s population.
+The app is a world map where countries are bigger depending on how many people they have.
 
 ## Idea Proposal
 
