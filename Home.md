@@ -8,7 +8,7 @@ Matthew Sokolovsky ms98862n@pace.edu
 
 ## Short description of the app
 
-The app is a world map where countries are bigger depending on how many people they have.
+The app is a world map where countries are bigger depending on how many people they have. It is surprising which countries have the most people.
 
 ## Idea Proposal
 
