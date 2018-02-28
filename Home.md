@@ -49,8 +49,15 @@ The app is a world map where countries are bigger depending on how many people t
 ## Communications
 *	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
 ## Tools
-*	List of tools for the project organized by Project Management, Technical and Communications tools
-*	List all the tools
+Project Management:
+* Git
+* GitHub
+
+Technical:
+* Android Studio
+
+Communication:
+* Slack
 
 NB: 
 *	The organization of the wiki is important
