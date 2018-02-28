@@ -20,10 +20,11 @@ The app is a world map where countries are bigger depending on how many people t
 
 
 
-(Things below are to be completed)
 
 ## Product Backlog
-*	Link to the Product Backlog
+
+[The product backlog is here.](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit?usp=sharing)
+
 ## Architecture & Design
 *	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 ## Content
