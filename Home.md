@@ -35,7 +35,7 @@ The app is a world map where countries are bigger depending on how many people t
 
 * Sprint 1
 
-[Sprint 1 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit?usp=sharing)
+[Sprint 1 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=245622103)
 
 *	Scrums
 1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
