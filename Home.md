@@ -28,9 +28,11 @@ The app is a world map where countries are bigger depending on how many people t
 ## Architecture & Design
 *	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 ## Content
-*	Link to the content (questionnaire, pictures, links etc…)
-*	This may be in GitHub issues and labelled as Content
-*	We need to have access to all the content in one click!
+
+[Content](https://docs.google.com/document/d/1YZcyG_W7gKXioT0xxxfaiMavHFOg4OzXdG90-z_inUQ/edit?usp=sharing)
+
+[Requirements Validation](https://docs.google.com/document/d/1_ibfBmnO98rQI8k91twaKD0qz6vOJ74R7Z5L6107n3U/edit?usp=sharing)
+
 ## Sprint 1 / 2 / 3
 
 * Sprint 1
