@@ -32,7 +32,11 @@ The app is a world map where countries are bigger depending on how many people t
 *	This may be in GitHub issues and labelled as Content
 *	We need to have access to all the content in one click!
 ## Sprint 1 / 2 / 3
-*	Sprint Planning / Goal
+
+* Sprint 1
+
+[Sprint 1 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit?usp=sharing)
+
 *	Scrums
 1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
 *	Demo & Retrospectives (the demo has a video)
