@@ -39,6 +39,20 @@ The app is a world map where countries are bigger depending on how many people t
 
 [Sprint 1 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=245622103)
 
+Scrum 1
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the start of the sprint?
+>     Since the start of the sprint, I got the app to display the distorted map picture.
+
+> What will I do before the next Scrum?
+>     I will figure out how to get the map displayed correctly.
+
+> What obstacles are impeding my progress?
+>     For some reason, certain countries, notably China, don’t appear on the map.
+
+
 *	Scrums
 1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
 *	Demo & Retrospectives (the demo has a video)
