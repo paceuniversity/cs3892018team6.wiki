@@ -52,6 +52,18 @@ Scrum 1
 > What obstacles are impeding my progress?
 >     For some reason, certain countries, notably China, don’t appear on the map.
 
+Scrum 2
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the last Scrum?
+>     I got the countries that were previously invisible on the map (such as China) to be visible.
+
+> What will I do before the next Scrum?
+>     I will get the countries to appear in color.
+
+> What obstacles are impeding my progress?
+>     The app does not rotate when the smartphone/tablet is turned.
 
 *	Scrums
 1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
@@ -75,6 +87,8 @@ Project Management:
 
 Technical:
 * Android Studio
+* ScapeToad
+* InkScape
 
 Communication:
 * Slack
