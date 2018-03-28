@@ -61,9 +61,10 @@ Scrum 2
 
 > What will I do before the next Scrum?
 >     I will get the countries to appear in color.
+>     If I have time, I will make it so that the app will rotate to orient with the device.
 
 > What obstacles are impeding my progress?
->     The app does not rotate when the smartphone/tablet is turned.
+>     I currently do not know how to make the app rotatable.
 
 *	Scrums
 1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
