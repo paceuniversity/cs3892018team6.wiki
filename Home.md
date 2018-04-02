@@ -66,6 +66,20 @@ Scrum 2
 > What obstacles are impeding my progress?
 >     I currently do not know how to make the app rotatable.
 
+Scrum 3
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the last Scrum?
+>     I got the countries to appear in color and the background to appear blue.
+>     I discovered that the app could already be rotated (the option was off on the phone I was testing with)
+
+> What will I do before the next Scrum?
+>     My next goal is to make the countries selectable (I want something to happen when the user touches a country).
+
+> What obstacles are impeding my progress?
+>     I have no idea how to make something happen when the user touches a certain part of the map. I am currently completely stuck.
+
 *	Scrums
 1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
 *	Demo & Retrospectives (the demo has a video)
