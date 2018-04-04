@@ -84,14 +84,14 @@ Scrum 1
 
 
 
-*	Scrums
-1.	Organized in inversechronological order with the names of the developer who submitted the scrum and the date it was submitted
 *	Demo & Retrospectives (the demo has a video)
 
 [Demo video](https://www.youtube.com/watch?v=5OQjiI5BJFg&feature=youtu.be)
 
 *	Code
-1. Link to the code. Be sure that all team members contribute to the code.
+
+[Code](https://github.com/paceuniversity/cs3892018team6/tree/master/ThePeopleMap)
+
 *	Testing
 1. 	Link to bug reports organized by sprint
 2. 	Testing report
