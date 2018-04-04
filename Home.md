@@ -84,11 +84,13 @@ Scrum 1
 
 
 
-*	Demo & Retrospectives (the demo has a video)
+*	Sprint 1 Demo and Retrospective
 
 [Demo video](https://www.youtube.com/watch?v=5OQjiI5BJFg&feature=youtu.be)
 
 [APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug.apk)
+
+[Retrospective](https://docs.google.com/document/d/19S_88701k4DJg5cIeNQlSiZPxv6bA-RoQR6g30vYLm0/edit?usp=sharing)
 
 * Sprint 2
 
