@@ -88,6 +88,8 @@ Scrum 1
 
 [Demo video](https://www.youtube.com/watch?v=5OQjiI5BJFg&feature=youtu.be)
 
+[APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug.apk)
+
 * Sprint 2
 
 [Sprint 2 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1270378673)
