@@ -136,6 +136,13 @@ Technical:
 Communication:
 * Slack
 
+Data Sources:
+* Map obtained from Natural Earth Data [Download Link](http://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip)
+* Population data obtained from World Population Review [Link to site](http://worldpopulationreview.com/countries/)
+
+
+[Rubric](https://docs.google.com/spreadsheets/d/1rh6F--TbfIYPMX8HTqSoSZOOmhZarWFzx08hXcwlizw/edit#gid=760048619)
+
 NB: 
 *	The organization of the wiki is important
 *	The English is important
