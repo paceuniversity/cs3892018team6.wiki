@@ -96,6 +96,19 @@ Scrum 1
 
 [Sprint 2 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1270378673)
 
+Scrum 1
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the start of the sprint?
+>     Since the start of the sprint, I began working on a data file containing the name, population, and color of each country.
+
+> What will I do before the next Scrum?
+>     I will finish working on the data file, and I will put the data on Firebase.
+
+> What obstacles are impeding my progress?
+>     I still need to decide how I'm going to structure the Firebase database.
+
 *	Code
 
 [Code](https://github.com/paceuniversity/cs3892018team6/tree/master/ThePeopleMap)
