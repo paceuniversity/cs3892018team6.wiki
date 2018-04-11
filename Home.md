@@ -96,6 +96,21 @@ Scrum 1
 
 [Sprint 2 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1270378673)
 
+Scrum 2
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the last Scrum?
+>     I finished working on the data file.
+>     I made it so that touching a country on the map brings up the country's name and population (currently the name and population are only shown in the LOGCAT, but I plan to show them in a pop-up window later on.
+>     I fixed bugs so that touching a part of the screen that's not a country doesn't crash the app.
+
+> What will I do before the next Scrum?
+>     I will make it so that touching a country will outline it.
+
+> What obstacles are impeding my progress?
+>     I don't know how to change the data on an XML file using a method (if I find out it's not possible, I'll make a different plan).
+
 Scrum 1
 
 > Matthew Sokolovsky
