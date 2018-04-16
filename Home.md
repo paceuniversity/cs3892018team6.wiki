@@ -96,6 +96,17 @@ Scrum 1
 
 [Sprint 2 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1270378673)
 
+Scrum 3
+
+> What did I accomplish since the last Scrum?
+>     I didn't implement anything, but I came to realize that it is unfeasible to outline countries on the map.
+
+> What will I do before the next Scrum?
+>     I will make it so that touching a country displays a pop-up or a window with its name and population.
+
+> What obstacles are impeding my progress?
+>     I will need to figure out how to display a window/pop-up. I will need to choose between a window or a pop-up, and I will need to decide where it will be displayed (I might make it appear at a different corner of the screen depending on where the touch event happened).
+
 Scrum 2
 
 > Matthew Sokolovsky
