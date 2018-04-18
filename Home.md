@@ -145,7 +145,7 @@ Scrum 1
 
 * Sprint 3
 
-
+[Sprint 3 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1588601070)
 
 *	Code
 
