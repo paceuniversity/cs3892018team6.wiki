@@ -135,6 +135,12 @@ Scrum 1
 > What obstacles are impeding my progress?
 >     I still need to decide how I'm going to structure the Firebase database.
 
+*	Sprint 2 Demo and Retrospective
+
+[Demo video](https://www.youtube.com/watch?v=j2faywBNJ3A&feature=youtu.be)
+
+[APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug-sprint2.apk)
+
 [Sprint 2 Retrospective](https://docs.google.com/document/d/1A8Pgc9oyLF0TrA66IUS36C_5bnjKjiDb6GgoQ1Lnk6o/edit?usp=sharing)
 
 *	Code
