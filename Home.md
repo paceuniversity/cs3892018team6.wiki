@@ -90,7 +90,7 @@ Scrum 1
 
 [APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug.apk)
 
-[Retrospective](https://docs.google.com/document/d/19S_88701k4DJg5cIeNQlSiZPxv6bA-RoQR6g30vYLm0/edit?usp=sharing)
+[Sprint 1 Retrospective](https://docs.google.com/document/d/19S_88701k4DJg5cIeNQlSiZPxv6bA-RoQR6g30vYLm0/edit?usp=sharing)
 
 * Sprint 2
 
@@ -134,6 +134,8 @@ Scrum 1
 
 > What obstacles are impeding my progress?
 >     I still need to decide how I'm going to structure the Firebase database.
+
+[Sprint 2 Retrospective](https://docs.google.com/document/d/1A8Pgc9oyLF0TrA66IUS36C_5bnjKjiDb6GgoQ1Lnk6o/edit?usp=sharing)
 
 *	Code
 
