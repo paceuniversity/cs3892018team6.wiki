@@ -147,6 +147,20 @@ Scrum 1
 
 [Sprint 3 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1588601070)
 
+Scrum 1
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the start of the sprint?
+>     Since the start of the sprint, I made it so that the app is automatically set to landscape mode (because the map is distorted when viewed in portrait mode)
+>     I failed to find a way to implement a zoom function. However, I realized that the phone already had a zoom function that was turned off. When I turned it on, I could zoom in on the map, and I could drag the map around. However, I could only drag the map around with two or more fingers; this might have to do with the fact that I already have a touch function for the map.
+
+> What will I do before the next Scrum?
+>     I will try to make it so that the map can be dragged around with one finger.
+
+> What obstacles are impeding my progress?
+>     I don't know how to implement a custom zoom in an Android app. When I looked it up, the only answers I found were about how to zoom in using a website app, not a basic app.
+
 *	Code
 
 [Code](https://github.com/paceuniversity/cs3892018team6/tree/master/ThePeopleMap)
