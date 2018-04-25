@@ -147,6 +147,19 @@ Scrum 1
 
 [Sprint 3 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1588601070)
 
+Scrum 2
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the last Scrum?
+>     I didn't accomplish anything in terms of code, but I found some decent sources for how to change the map size and move it around.
+
+> What will I do before the next Scrum?
+>     I will try to make it so that the map can be zoomed in/out with a finger spread/pinch. I will try to make it so that the name and population display for the countries will not change size when the map is zoomed in/out.
+
+> What obstacles are impeding my progress?
+>     I still don't know how to implement these features. However, now I feel like I could figure it out.
+
 Scrum 1
 
 > Matthew Sokolovsky
