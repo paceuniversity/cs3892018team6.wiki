@@ -26,7 +26,9 @@ The app is a world map where countries are bigger depending on how many people t
 [The product backlog is here.](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit?usp=sharing)
 
 ## Architecture & Design
-*	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+[Link](https://docs.google.com/document/d/1FILZKC55Jy8lpByyGsiCcJ2Lr-wDuVJCDpy615v3NHA/edit?usp=sharing)
+
 ## Content
 
 [Content](https://docs.google.com/document/d/1YZcyG_W7gKXioT0xxxfaiMavHFOg4OzXdG90-z_inUQ/edit?usp=sharing)
