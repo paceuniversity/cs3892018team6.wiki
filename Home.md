@@ -149,6 +149,21 @@ Scrum 1
 
 [Sprint 3 Goal](https://docs.google.com/spreadsheets/d/18gpWX9xkgTTHTaPTC1TktCEqRMw4vdPvQExjHajgJXA/edit#gid=1588601070)
 
+Scrum 3
+
+> Matthew Sokolovsky
+
+> What did I accomplish since the last Scrum?
+>     I made it so that the map can be zoomed in and out with two fingers and the map can be dragged around with one finger while it's zoomed in. 
+
+> What will I do before the next Scrum?
+>     I will make it so that going back while on the map activity will not break the app.
+>     I will make it so that the name and population are displayed in some sort of window, rather than just plain text.
+>     I will test the app more.
+
+> What obstacles are impeding my progress?
+>     I don't yet know how to implement my goals for the next Scrum.
+
 Scrum 2
 
 > Matthew Sokolovsky
