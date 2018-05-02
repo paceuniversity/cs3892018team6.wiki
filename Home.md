@@ -191,6 +191,14 @@ Scrum 1
 > What obstacles are impeding my progress?
 >     I don't know how to implement a custom zoom in an Android app. When I looked it up, the only answers I found were about how to zoom in using a website app, not a basic app.
 
+*	Sprint 3 Demo and Retrospective
+
+[Demo video](https://www.youtube.com/watch?v=j2faywBNJ3A&feature=youtu.be)
+
+[APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug-sprint2.apk)
+
+[Sprint 3 Retrospective](https://docs.google.com/document/d/1LidVeeOUyHMXPn1Wjp3ev6ZZgxbOvnc5mrueaLmoHqE/edit?usp=sharing)
+
 *	Code
 
 [Code](https://github.com/paceuniversity/cs3892018team6/tree/master/ThePeopleMap)
