@@ -193,7 +193,7 @@ Scrum 1
 
 *	Sprint 3 Demo and Retrospective
 
-[Demo video](https://www.youtube.com/watch?v=j2faywBNJ3A&feature=youtu.be)
+[Demo video](https://www.youtube.com/watch?v=fOHONC1vteM&feature=youtu.be)
 
 [APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug-sprint3.apk)
 
@@ -225,6 +225,11 @@ Technical:
 
 Communication:
 * Slack
+
+Presentation:
+* Vysor
+* CamStudio
+* Youtube
 
 Data Sources:
 * Map obtained from Natural Earth Data ([Download Link](http://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip))
