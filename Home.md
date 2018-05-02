@@ -195,7 +195,7 @@ Scrum 1
 
 [Demo video](https://www.youtube.com/watch?v=j2faywBNJ3A&feature=youtu.be)
 
-[APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug-sprint2.apk)
+[APK](https://github.com/paceuniversity/cs3892018team6/raw/master/app-debug-sprint3.apk)
 
 [Sprint 3 Retrospective](https://docs.google.com/document/d/1LidVeeOUyHMXPn1Wjp3ev6ZZgxbOvnc5mrueaLmoHqE/edit?usp=sharing)
 
