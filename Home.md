@@ -203,20 +203,25 @@ Scrum 1
 
 [Code](https://github.com/paceuniversity/cs3892018team6/tree/master/ThePeopleMap)
 
-*	Testing
-1. 	Link to bug reports organized by sprint
-2. 	Testing report
-*	Auditing
-1.	Red/orange/green status
-2.	Auditing report
+## Testing by other teams
+
+[Link to Issues section](https://github.com/paceuniversity/CS3892018team6/issues)
+
 ## Process description
-*	Reflection on the process used during the project (to be done at the end of the semester)
+[Reflection](https://docs.google.com/document/d/1kVvRWV5ALXga_uVWeZ_F3O48oAAmO6P22bKNlbK4HnI/edit?usp=sharing)
 ## Communications
-*	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+[Team 6 Slack channel](https://cs3892018.slack.com/messages/C9D0B0R6E/)
 ## Tools
 Project Management:
 * Git
 * GitHub
+
+Project Documentation:
+* Google Docs
+* GitHub (wiki)
+
+Requirements:
+* Google Sheets
 
 Technical:
 * Android Studio
