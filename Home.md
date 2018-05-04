@@ -220,6 +220,10 @@ Project Documentation:
 * Google Docs
 * GitHub (wiki)
 
+UML:
+* Microsoft OneNote
+* Microsoft Paint
+
 Requirements:
 * Google Sheets
 
@@ -242,12 +246,3 @@ Data Sources:
 
 
 [Rubric](https://docs.google.com/spreadsheets/d/1rh6F--TbfIYPMX8HTqSoSZOOmhZarWFzx08hXcwlizw/edit#gid=760048619)
-
-NB: 
-*	The organization of the wiki is important
-*	The English is important
-*	The form is important. It must be easy for the reader to go through all the material
-*	Create pages if necessary to make the documentation easier to read
-*	Please do not use long urls. Use short urls
-*	The organization of the wiki can be changed but all the components must be available
-*	The size of the images on the wiki must be adapted
