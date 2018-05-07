@@ -2,6 +2,8 @@
 
 The People Map
 
+![](https://raw.githubusercontent.com/paceuniversity/cs3892018team6/master/ThePeopleMap/ME_PeopleMapPoster.PNG)
+
 ## Team 
 
 Matthew Sokolovsky ms98862n@pace.edu
